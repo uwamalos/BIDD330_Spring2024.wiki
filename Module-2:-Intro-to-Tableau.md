@@ -1,6 +1,9 @@
 **Name**: Amanda Hennlein
+
 **Date**: 04/17/2025
+
 **Course**: BIDD 330 A Sp 25: Data Management, Maintenance, And Reporting
+
 **Assignment 02**
 
 # Introduction to Tableau
