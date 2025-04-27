@@ -31,11 +31,11 @@ _**Figure 1 – Sample Jupyter Notebook for final.**_
 I would recommend it with reservations.  Success might depend on how resolute/tech savvy the class cohort is.   Following this installation steps from https://phoenixnap.com/kb/install-spark-on-windows-10 seemed pretty straightforward until altering environment variables didn’t have the outcome expected.  After about an hour of troubleshooting the variables, I was able to get Spark up and running and run through the demo on the site with few issues.  Once I moved on to Tim’s demo, everything went smoothly other than needing to properly identify the path to the Bing data file on my machine.  Compared to the many configuration screens and long wait to load the data into SSMS, it was interesting to see how blazing fast Spark was at loading up the 4.7 million row Bing data file.
 Having the demo as an extra credit task seems sufficient in this certificate, unless there are going to be future modules created to practice working with Spark.  I’ve heard of Spark/Databricks within the big data and analytics space, so it seems useful to have some awareness of these tools (and it looks like a deeper dive can be taken via the [UWCE's Big Data Technologies certificate](https://www.pce.uw.edu/certificates/big-data-technologies). 
 
-![Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkDemo.JPG) 
+![Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkLoad.JPG) 
 
 _**Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds**_
 
-![Figure 3 - Final query of the Spark/Databricks demo.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkLoad.JPG) 
+![Figure 3 - Final query of the Spark/Databricks demo.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkDemo.JPG) 
 
 _**Figure 3 - Final query of the Spark/Databricks demo.**_
 
