@@ -23,14 +23,21 @@ Inserting .csv files into SQL server using the SSMS UI was very easy, even for a
 ### If you chose Jupyter Notebook as the final, how would you build it?
 Without knowing exactly what the final will require, within Jupyter Notebook I would try to build out each of the steps needed to perform the entire ETL and visualization process from the notebook.  The layout and sections for code to run could look like this:
  
- Figure 1 – Sample Jupyter Notebook for final.
+![ Figure 1 – Sample Jupyter Notebook for final.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/JupyterFinal.JPG)
+
+_**Figure 1 – Sample Jupyter Notebook for final.**_
 
 ### Would you recommend students attempt to build a demo of Databricks or do you think this is above the scope of this certificate?
 I would recommend it with reservations.  Success might depend on how resolute/tech savvy the class cohort is.   Following this installation steps from https://phoenixnap.com/kb/install-spark-on-windows-10 seemed pretty straightforward until altering environment variables didn’t have the outcome expected.  After about an hour of troubleshooting the variables, I was able to get Spark up and running and run through the demo on the site with few issues.  Once I moved on to Tim’s demo, everything went smoothly other than needing to properly identify the path to the Bing data file on my machine.  Compared to the many configuration screens and long wait to load the data into SSMS, it was interesting to see how blazing fast Spark was at loading up the 4.7 million row Bing data file.
 Having the demo as an extra credit task seems sufficient in this certificate, unless there are going to be future modules created to practice working with Spark.  I’ve heard of Spark/Databricks within the big data and analytics space, so it seems useful to have some awareness of these tools (and it looks like a deeper dive can be taken via the [UWCE's Big Data Technologies certificate](https://www.pce.uw.edu/certificates/big-data-technologies). 
- 
-Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds
- 
-Figure 3 - Final query of the Spark/Databricks demo.
+
+![Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkDemo.JPG) 
+
+_**Figure 2 – Spark loading the 4.7 million rows csv file in .6 seconds**_
+
+![Figure 3 - Final query of the Spark/Databricks demo.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%203/SparkLoad.JPG) 
+
+_**Figure 3 - Final query of the Spark/Databricks demo.**_
+
 ## Summary 
 In this document I reviewed the new features in python and Jupyter Notebook, experiences loading .csv data into SSMS and Spark/Databricks, and possible Jupyter Notebook layouts for the final project.
