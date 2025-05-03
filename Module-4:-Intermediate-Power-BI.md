@@ -16,11 +16,16 @@ This week we dove into intermediate Power BI techniques.  First, we connected vi
 Next, we designed a navigation panel in order to be able to easily navigate between report pages.  Assuming our final will require navigating between multiple pages, I would invest more time getting the panel and button actions configured/perfect on ONE of the pages, then applying it to the other pages.  For the homework, I copied the panel before getting the actions applied to the buttons and had to spend a fair amount of time going page to page and configuring the actions on each page.  I also learned if you don’t uncheck “Data” on your bookmark configuration, filters on a page will get wiped out on navigation – very annoying to discover when one page is completely driven on filters and you have to keep reconfiguring it while testing the navigate.
 
 ![Figure 1 – Unchecking the “Data” option for my bookmarks.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%204/Images/Bookmark_data.JPG)
+
 Figure 1 – Unchecking the “Data” option for my bookmarks.
 
 We learned about TOP N filtering which allows us to see the top or bottom N values for a visual.  I preferred the YouTube video solution for creating a slicer and table combination that offers N values to be selected, over using the built-in filters for each of the visualizations on the dashboard.  For our final, adding TOP N filtering will be useful to help us see trends for top values in our data.   
- 
+
+![Figure 2 - Filtering a specific visual, vs. …](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%204/Images/visualfiltering.png)
+
 Figure 2 - Filtering a specific visual, vs. …
+
+![Figure 3 - Creating a Select Top N table and linking in your DAX query.](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%204/Images/topNtable.png)
  
 Figure 3 - Creating a Select Top N table and linking in your DAX query.
 
