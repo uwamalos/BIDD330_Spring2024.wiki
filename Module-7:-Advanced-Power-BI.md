@@ -15,7 +15,9 @@ This document will review lessons learned during Assignment 7 on Advanced Power 
 ## Assignment 7 Lessons Learned
 In assignment 7, I built an advanced Power BI Dashboard.  I found this assignment challenging; especially attempting to get the counts as close as possible between the new Worldwide dashboard and the US drill through.  It was interesting to play with the different visuals and the drill down feature, but I struggled a lot with trying to get DAX to generate the right calculations as the Covid state data totals don’t easily match up to the Covid country level data.  This part of the assignment easily took me 12 hours.  (Edit on 5/29: Upon review of the answer key, I was probably overthinking using the state data.)
 Throughout this course I’ve learned working with raw data is harder than cleansed data because raw data is often not organized or formatted in the way that you want to use it, and it can be inconsistent and filled with errors or missing values.  For example, in our last assignment working with Jupyter Notebook, I pulled a data source formatted as a spreadsheet to include in the provided data set.  The spreadsheet was clearly formatted for human use and readability, but not easily usable for adding to the data frames or machine learning.  Once the data was cleansed however, it was much easier to create reports and visualizations with it.
- 
+
+ ![Figure 1 – Various notes in a data set that needed to be filtered out when extracting for a data frame](https://github.com/uwamalos/BIDD330_Spring2024/blob/main/Images/Module%207/cleansing_data.png)
+
 _**Figure 1 – Various notes in a data set that needed to be filtered out when extracting for a data frame**_
 
 Another item learned this course was the ease of using a database rather than .csv files.  Loading up an existing .bacpac file as an import tier application into SQL Server Management Studio was much quicker than adding in a .csv file. This has also been useful for re-creating an instance of our final project database on my local machine.
